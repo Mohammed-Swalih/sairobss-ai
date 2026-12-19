@@ -20,7 +20,7 @@ Its architecture prioritizes scalability, maintainability, and future expansion,
 
 The primary Streamlit interface used to communicate with the AI, monitor system status, access tools, and control connected robotics hardware.
 
-<img width="959" height="475" alt="Screenshot 2026-07-03 224304" src="https://github.com/user-attachments/assets/8eddf86d-994b-45a5-a512-640a3b2d6df1" />
+<img width="959" height="475" alt="Home_Page" src="assets/images/web_home.png" />
 
 ---
 
@@ -28,7 +28,7 @@ The primary Streamlit interface used to communicate with the AI, monitor system 
 
 Real-time conversational interface supporting wake-word detection, speech recognition, natural language processing, and asynchronous text-to-speech generation.
 
-<img width="959" height="475" alt="Screenshot 2026-07-03 224452" src="https://github.com/user-attachments/assets/4b73664b-5780-4a29-bb87-1e7d88b320e4" />
+<img width="959" height="475" alt="Voice_Chat_Page" src="assets/images/web_voicechat.png" />
 
 ---
 
@@ -42,7 +42,7 @@ Displays real-time environmental statistics collected by the robot, including:
 - VOC Levels
 - Environmental Reports
 
-<img width="959" height="475" alt="Screenshot 2026-07-03 224330" src="https://github.com/user-attachments/assets/ca9fe0f1-8f82-4770-adb3-aff3c64c5ebd" />
+<img width="959" height="475" alt="Screenshot 2026-07-03 224330" src="assets/images/web_dashboard.png" />
 
 ---
 
